@@ -1,0 +1,10 @@
+streamlit>=1.36
+google-genai
+python-dotenv
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+nbformat

@@ -1,0 +1,4 @@
+feature,status,output,error
+max_tokens,rejected_or_error,,GEMINI_API_KEY is missing. Add it to your local .env file.
+stop_sequence,rejected_or_error,,generate() got an unexpected keyword argument 'stop_sequences'
+seed,rejected_or_error,,generate() got an unexpected keyword argument 'seed'

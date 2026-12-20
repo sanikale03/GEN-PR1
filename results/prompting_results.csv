@@ -1,0 +1,151 @@
+technique,row_id,true,pred,latency_sec,input_tokens,output_tokens,raw_output,error
+Zero-shot,0,negative,error,3.9899954572319984e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,1,negative,error,3.520003519952297e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,2,negative,error,3.120000474154949e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,3,negative,error,2.41999514400959e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,4,negative,error,1.6300007700920105e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,5,negative,error,1.3600103557109833e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,6,negative,error,1.2699980288743973e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,7,negative,error,1.3100216165184975e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,8,negative,error,1.1299969628453255e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,9,negative,error,4.12999652326107e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,10,neutral,error,2.0300038158893585e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,11,neutral,error,1.8300022929906845e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,12,neutral,error,1.5300000086426735e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,13,neutral,error,2.9399991035461426e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,14,neutral,error,5.270005203783512e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,15,neutral,error,2.4300068616867065e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,16,neutral,error,2.7999980375170708e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,17,neutral,error,2.510007470846176e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,18,neutral,error,3.409991040825844e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,19,neutral,error,2.66998540610075e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,20,positive,error,2.7999980375170708e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,21,positive,error,9.320001117885113e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,22,positive,error,2.9399991035461426e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,23,positive,error,2.550007775425911e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,24,positive,error,2.650008536875248e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,25,positive,error,2.6799971237778664e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,26,positive,error,2.4399952962994576e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,27,positive,error,2.510007470846176e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,28,positive,error,2.619996666908264e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,29,positive,error,2.4900073185563087e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,0,negative,error,3.679981455206871e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,1,negative,error,2.350006252527237e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,2,negative,error,2.840021625161171e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,3,negative,error,3.560003824532032e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,4,negative,error,4.9900030717253685e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,5,negative,error,5.120015703141689e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,6,negative,error,2.8299866244196892e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,7,negative,error,2.750009298324585e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,8,negative,error,3.42000275850296e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,9,negative,error,3.160000778734684e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,10,neutral,error,3.0099879950284958e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,11,neutral,error,2.759997732937336e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,12,neutral,error,3.0100112780928612e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,13,neutral,error,3.090011887252331e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,14,neutral,error,2.5099841877818108e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,15,neutral,error,3.969995304942131e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,16,neutral,error,5.3999945521354675e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,17,neutral,error,5.389982834458351e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,18,neutral,error,0.00015199999324977398,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,19,neutral,error,5.119992420077324e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,20,positive,error,3.100000321865082e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,21,positive,error,2.4800188839435577e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,22,positive,error,2.3900065571069717e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,23,positive,error,2.640020102262497e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,24,positive,error,2.9700109735131264e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,25,positive,error,2.7900096029043198e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,26,positive,error,0.00015620002523064613,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,27,positive,error,3.329990431666374e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,28,positive,error,0.0002188999205827713,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+One-shot,29,positive,error,0.00013780011795461178,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,0,negative,error,4.20999713242054e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,1,negative,error,4.419987089931965e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,2,negative,error,3.829994238913059e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,3,negative,error,6.170012056827545e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,4,negative,error,0.00012700003571808338,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,5,negative,error,0.0001284000463783741,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,6,negative,error,8.050003089010715e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,7,negative,error,6.869994103908539e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,8,negative,error,2.2300053387880325e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,9,negative,error,1.4699995517730713e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,10,neutral,error,4.4800108298659325e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,11,neutral,error,3.820005804300308e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,12,neutral,error,8.310005068778992e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,13,neutral,error,4.440010525286198e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,14,neutral,error,3.2300129532814026e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,15,neutral,error,3.360002301633358e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,16,neutral,error,2.9700109735131264e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,17,neutral,error,3.769993782043457e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,18,neutral,error,4.440010525286198e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,19,neutral,error,8.459994569420815e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,20,positive,error,0.0001058999914675951,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,21,positive,error,4.5900000259280205e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,22,positive,error,2.6799971237778664e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,23,positive,error,2.6700086891651154e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,24,positive,error,3.3400021493434906e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,25,positive,error,1.640012487769127e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,26,positive,error,2.4799956008791924e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,27,positive,error,2.4999957531690598e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,28,positive,error,3.25001310557127e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Few-shot,29,positive,error,3.300001844763756e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,0,negative,error,2.659996971487999e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,1,negative,error,2.9100105166435242e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,2,negative,error,1.950003206729889e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,3,negative,error,1.9300030544400215e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,4,negative,error,2.110004425048828e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,5,negative,error,2.3600179702043533e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,6,negative,error,2.00001522898674e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,7,negative,error,2.4999957531690598e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,8,negative,error,2.610008232295513e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,9,negative,error,2.059992402791977e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,10,neutral,error,2.2399937734007835e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,11,neutral,error,2.750009298324585e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,12,neutral,error,2.429983578622341e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,13,neutral,error,2.1999934688210487e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,14,neutral,error,2.4799956008791924e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,15,neutral,error,0.00010750000365078449,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,16,neutral,error,5.8200210332870483e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,17,neutral,error,2.9399991035461426e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,18,neutral,error,6.84000551700592e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,19,neutral,error,3.160000778734684e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,20,positive,error,3.700004890561104e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,21,positive,error,4.2499974370002747e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,22,positive,error,3.410014323890209e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,23,positive,error,6.29001297056675e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,24,positive,error,2.750009298324585e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,25,positive,error,2.619996666908264e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,26,positive,error,2.7900096029043198e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,27,positive,error,3.0399998649954796e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,28,positive,error,2.9999995604157448e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Role + JSON,29,positive,error,2.6700086891651154e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,0,negative,error,3.210012800991535e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,1,negative,error,7.930002175271511e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,2,negative,error,3.360002301633358e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,3,negative,error,5.389982834458351e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,4,negative,error,3.709993325173855e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,5,negative,error,3.469991497695446e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,6,negative,error,3.050011582672596e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,7,negative,error,3.3899908885359764e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,8,negative,error,3.850017674267292e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,9,negative,error,5.530007183551788e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,10,neutral,error,5.650008097290993e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,11,neutral,error,2.950010821223259e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,12,neutral,error,2.4999957531690598e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,13,neutral,error,3.969995304942131e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,14,neutral,error,2.5800196453928947e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,15,neutral,error,2.8600217774510384e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,16,neutral,error,2.510007470846176e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,17,neutral,error,2.569984644651413e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,18,neutral,error,2.3700064048171043e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,19,neutral,error,9.159999899566174e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,20,positive,error,3.909994848072529e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,21,positive,error,3.760005347430706e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,22,positive,error,2.759997732937336e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,23,positive,error,2.1900050342082977e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,24,positive,error,3.160000778734684e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,25,positive,error,2.9899878427386284e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,26,positive,error,4.509999416768551e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,27,positive,error,3.210012800991535e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,28,positive,error,1.5900004655122757e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Reasoned answer,29,positive,error,1.1899974197149277e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.

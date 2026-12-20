@@ -1,0 +1,6 @@
+technique,accuracy,macro_f1,invalid_pct,mean_latency_sec,mean_input_tokens,mean_output_tokens,n
+Few-shot,,,100.0,4.9036694690585136e-05,,,30
+One-shot,,,100.0,5.171668405334155e-05,,,30
+Reasoned answer,,,100.0,3.642668792357047e-05,,,30
+Role + JSON,,,100.0,3.307336786140998e-05,,,30
+Zero-shot,,,100.0,2.8100012180705865e-05,,,30

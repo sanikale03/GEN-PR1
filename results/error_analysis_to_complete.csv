@@ -1,0 +1,9 @@
+technique,row_id,true,pred,latency_sec,input_tokens,output_tokens,raw_output,error
+Zero-shot,0,negative,error,3.9899954572319984e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,1,negative,error,3.520003519952297e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,2,negative,error,3.120000474154949e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,3,negative,error,2.41999514400959e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,4,negative,error,1.6300007700920105e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,5,negative,error,1.3600103557109833e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,6,negative,error,1.2699980288743973e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
+Zero-shot,7,negative,error,1.3100216165184975e-05,,,,GEMINI_API_KEY is missing. Add it to your local .env file.
